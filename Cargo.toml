@@ -8,7 +8,7 @@ license = "MIT OR Apache-2.0"
 readme = "README.md"
 repository = "https://github.com/rpertsov/nrc1"
 keywords = ["example", "rust", "learning"]
-categories = ["development-tools", "education"]
+categories = ["development-tools", "learning"]
 
 [lib]
 name = "nrc1"
