@@ -1,0 +1,21 @@
+[package]
+name = "nrc1"
+version = "1.0.0"
+edition = "2021"
+authors = ["rpertsov <rpertsov@gmail.com>"]
+description = "First simple crate made by student"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/rpertsov/nrc1"
+keywords = ["example", "rust", "learning"]
+categories = ["development-tools", "education"]
+
+[lib]
+name = "nrc1"
+path = "src/lib.rs"
+
+[[bin]]
+name = "nrc1"
+path = "src/main.rs"
+
+[dependencies]
